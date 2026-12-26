@@ -522,6 +522,7 @@
     tags:
     - WhitelistChameleon
     - FireHelmet
+    - AtmosFireHelmet
     - CorgiWearable
   - type: HideLayerClothing # Goobstation Start
     layers:
@@ -843,6 +844,9 @@
   name: metal hydrogen helmet
   description: A superb helmet made with the toughest and rarest materials available to man.
   components:
+  - type: Tag
+    tags:
+    - MetalHydrogenHelmet
   - type: Sprite
     sprite: Clothing/Head/Helmets/metal_hydrogen_helmet.rsi
   - type: Clothing

@@ -10,7 +10,7 @@
       - tag: MetalHydrogenHelmet
         name: clothing-metal-hydrogen-helmet
         icon:
-          sprite: _Funkystation/Clothing/Head/Helmets/metal_hydrogen_helmet.rsi
+          sprite: Clothing/Head/Helmets/metal_hydrogen_helmet.rsi
           state: icon
         doAfter: 1
       - tag: AtmosFireHelmet
